@@ -1,0 +1,52 @@
+import { NativeStackScreenProps } from '@react-navigation/native-stack';
+
+export type RootStackParamList = {
+  Splash: undefined;
+  RoleSelection: undefined;
+  OtpVerification: undefined;
+  DriverOnboarding1: undefined;
+  DriverOnboarding2: undefined;
+  DriverOnboarding3: undefined;
+  DriverProfileSetup: undefined;
+  OwnerOnboarding1: undefined;
+  OwnerOnboarding2: undefined;
+  OwnerOnboarding3: undefined;
+  OwnerProfileSetup: undefined;
+  HomeMap: undefined;
+  SearchFilter: undefined;
+  SpotDetail: { spotId?: string } | undefined;
+  EvChargerDetail: { spotId?: string } | undefined;
+  BookingStep1: undefined;
+  BookingStep2: undefined;
+  BookingConfirmed: undefined;
+  ActiveBooking: undefined;
+  MyBookings: undefined;
+  DriverProfile: undefined;
+  RateReview: undefined;
+  OwnerDashboard: undefined;
+  ManageSpots: undefined;
+  ListSpotStep1: undefined;
+  ListSpotStep2: undefined;
+  ListSpotStep3: undefined;
+  ListSpotStep4: undefined;
+  ListSpotStep5: undefined;
+  OwnerProfile: undefined;
+  EarningsPayouts: undefined;
+  BookingRequests: undefined;
+  BookingRequestsEmpty: undefined;
+  Settings: undefined;
+  Notifications: undefined;
+  HelpSupport: undefined;
+  InAppChat: undefined;
+  NoInternet: undefined;
+  NoBookingsEmpty: undefined;
+  NoSpotsFound: undefined;
+  LocationDenied: undefined;
+  SessionExpired: undefined;
+  PaymentFailed: undefined;
+  SpotUnavailable: undefined;
+  SpotEdit: { spotId?: string } | undefined;
+};
+
+export type RootStackProps<T extends keyof RootStackParamList> =
+  NativeStackScreenProps<RootStackParamList, T>;

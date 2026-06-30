@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "ParkOS",
+    "slug": "car-park-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#F4F4F2"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true },
+    "android": {},
+    "web": {}
+  }
+}

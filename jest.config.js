@@ -1,0 +1,40 @@
+module.exports = {
+  preset: 'jest-expo',
+  setupFilesAfterEnv: ['@testing-library/jest-native/extend-expect', '<rootDir>/jest.setup.js'],
+  transformIgnorePatterns: [
+    'node_modules/(?!((jest-)?react-native|@react-native(-community)?|expo(nent)?|@expo(nent)?/.*|@expo-google-fonts/.*|react-navigation|@react-navigation/.*|@unimodules/.*|unimodules|sentry-expo|native-base|react-native-svg|zustand))',
+  ],
+  moduleNameMapper: {
+    '\\.(png|jpg|jpeg|gif|webp|ttf|otf)$': '<rootDir>/__mocks__/fileMock.js',
+    '\\.svg$': '<rootDir>/__mocks__/svgMock.js',
+  },
+  collectCoverage: true,
+  collectCoverageFrom: [
+    'app/screens/**/*.{ts,tsx}',
+    'src/components/**/*.{ts,tsx}',
+    'src/services/**/*.{ts,tsx}',
+    'src/store/**/*.{ts,tsx}',
+    'src/utils/**/*.{ts,tsx}',
+    'src/hooks/**/*.{ts,tsx}',
+    '!**/*.d.ts',
+    '!**/node_modules/**',
+    '!**/coverage/**',
+    '!**/dist/**',
+    '!**/build/**',
+    '!**/assets/**',
+    '!**/.expo/**',
+    '!**/*.config.{js,ts}',
+    '!**/types/**',
+  ],
+  coverageDirectory: '<rootDir>/coverage',
+  coverageReporters: ['text', 'lcov', 'html', 'json-summary'],
+  coverageThreshold: {
+    global: {
+      statements: 80,
+      functions: 80,
+      branches: 70,
+      lines: 80,
+    },
+  },
+  testMatch: ['**/__tests__/**/*.test.{ts,tsx}'],
+};
